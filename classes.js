@@ -11,7 +11,7 @@ class rectangle {
     }
 
     paint() {
-        console.log("painting with color ${this.color}");
+        console.log(`painting with color ${this.color}`);
 
     }
 }
