@@ -18,4 +18,5 @@ class rectangle {
 
 const rect= new rectangle(10, 20, "red");
 const area = rect.area();
+rect.paint();   
 console.log("Area of rectangle is: " + area);
